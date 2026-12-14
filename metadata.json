@@ -1,0 +1,6 @@
+{
+  "name": "Concord",
+  "description": "A sleek dark-mode community and real-time chatting app with servers, text and voice channels, direct messaging, media sharing, user roles, and presence indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
